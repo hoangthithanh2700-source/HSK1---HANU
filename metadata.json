@@ -1,0 +1,6 @@
+{
+  "name": "Luyện nghe nói HSK1",
+  "description": "Nền tảng luyện nghe nói tiếng Trung HSK1 chuẩn giọng bản xứ với AI Tiểu Ngữ, phong cách Cố Cung và hoa mộc lan thanh lịch. Slogan: 好好学习，天天向上.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

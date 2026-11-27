@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luyện nghe nói HSK1 - 好好学习，天天向上</title>
+    <meta
+      name="description"
+      content="Nền tảng luyện nghe nói tiếng Trung HSK1 chuẩn giọng bản xứ với AI Tiểu Ngữ, phong cách Cố Cung và hoa mộc lan thanh lịch. Slogan: 好好学习，天天向上."
+    />
+    <meta property="og:title" content="Luyện nghe nói HSK1 - 好好学习，天天向上" />
+    <meta
+      property="og:description"
+      content="Nền tảng luyện nghe nói tiếng Trung HSK1 chuẩn giọng bản xứ với AI Tiểu Ngữ, phong cách Cố Cung và hoa mộc lan thanh lịch. Slogan: 好好学习，天天向上."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mali:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+SC:wght@400;500;700&family=Nunito:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&family=Quicksand:wght@500;600;700&family=ZCOOL+KuaiLe&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <!-- Bright Twinkling Starry Sky + Gliding HSK1 Chinese Characters -->
+    <div id="starry-sky-backdrop" class="starry-sky-backdrop" aria-hidden="true"></div>
+
+    <div class="app-shell">
+      <!-- ==================== HEADER ==================== -->
+      <header class="site-header">
+        <!-- Starry Top Banner -->
+        <div class="top-banner">
+          <div class="top-banner-inner">
+            <div class="top-banner-left">
+              <span class="dot-gold"></span>
+              <span>Luyện nghe nói HSK1</span>
+            </div>
+
+            <div class="top-banner-center">
+              <span class="slogan-cn">好好学习，天天向上</span>
+              <span class="slogan-vi">(Chăm chỉ học tập, ngày ngày tiến bộ!)</span>
+            </div>
+
+            <div class="top-banner-right">
+              <span class="speed-label">Tốc độ đọc mẫu:</span>
+              <button
+                id="btn-audio-speed"
+                class="btn-speed"
+                type="button"
+                title="Đổi tốc độ phát âm thanh"
+              >
+                🐢 Chậm 0.85x
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3-Zone Main Navigation -->
+        <div class="header-nav-wrap">
+          <!-- Zone 1: Brand -->
+          <button id="btn-brand-home" class="brand-btn" type="button">
+            <div class="imperial-seal">
+              <div class="imperial-seal-inner">
+                <span class="seal-cn">★</span>
+                <span class="seal-hsk">HSK 1</span>
+              </div>
+            </div>
+            <div>
+              <div class="brand-title">Luyện nghe nói HSK1</div>
+              <div class="brand-subtitle">Vườn Sao Tiếng Trung • Vui Học Cùng Tiểu Ngữ</div>
+            </div>
+          </button>
+
+          <!-- Zone 2: 5 Primary Tabs -->
+          <nav class="main-nav scrollbar-none" aria-label="Điều hướng chính">
+            <button class="nav-btn active" data-tab="lessons" type="button">
+              <span data-icon="bookOpen"></span>
+              <span>Sách giáo trình HSK1</span>
+            </button>
+            <button class="nav-btn" data-tab="call" type="button">
+              <span class="gold-icon" data-icon="phoneCall"></span>
+              <span>AI Tiểu Ngữ</span>
+            </button>
+            <button class="nav-btn" data-tab="speaking" type="button">
+              <span data-icon="mic"></span>
+              <span>Luyện nói chủ đề</span>
+            </button>
+            <button class="nav-btn" data-tab="shadowing" type="button">
+              <span data-icon="headphones"></span>
+              <span>Shadowing</span>
+            </button>
+            <button class="nav-btn" data-tab="translate" type="button">
+              <span class="gold-icon" data-icon="languages"></span>
+              <span>Luyện dịch</span>
+            </button>
+          </nav>
+
+          <!-- Zone 3: Primary CTA -->
+          <button id="btn-header-call" class="btn-header-cta" type="button">
+            <span data-icon="sparkles"></span>
+            <span class="cta-label-prefix">Gọi điện</span>
+            <span>AI Tiểu Ngữ</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Open Pastel Star & Heart Gliding Ribbon -->
+      <div class="starry-sky-ribbon" aria-hidden="true">
+        <span class="ribbon-star ribbon-star-1">✦</span>
+        <span class="ribbon-star ribbon-star-2">♥</span>
+        <span class="ribbon-star ribbon-star-3">☆</span>
+        <span class="ribbon-star ribbon-star-4">✦</span>
+        <span class="ribbon-star ribbon-star-5">♥</span>
+        <span class="ribbon-star ribbon-star-6">☆</span>
+        <div class="ribbon-track">
+          <div class="ribbon-seq">
+            <span class="ribbon-word rw-berry">✦ 你好 <small>nǐ hǎo</small></span>
+            <span class="ribbon-word rw-rose">♥ 好好学习 <small>hǎohǎo xuéxí</small></span>
+            <span class="ribbon-word rw-cocoa">☆ 天天向上 <small>tiāntiān xiàngshàng</small></span>
+            <span class="ribbon-word rw-berry">✦ 加油 <small>jiāyóu</small></span>
+            <span class="ribbon-word rw-rose">♥ 汉语 <small>Hànyǔ</small></span>
+            <span class="ribbon-word rw-cocoa">☆ 朋友 <small>péngyou</small></span>
+            <span class="ribbon-word rw-berry">✦ 开心 <small>kāixīn</small></span>
+            <span class="ribbon-word rw-rose">♥ 谢谢 <small>xièxie</small></span>
+            <span class="ribbon-word rw-cocoa">☆ 真棒 <small>zhēn bàng</small></span>
+          </div>
+          <div class="ribbon-seq" aria-hidden="true">
+            <span class="ribbon-word rw-berry">✦ 你好 <small>nǐ hǎo</small></span>
+            <span class="ribbon-word rw-rose">♥ 好好学习 <small>hǎohǎo xuéxí</small></span>
+            <span class="ribbon-word rw-cocoa">☆ 天天向上 <small>tiāntiān xiàngshàng</small></span>
+            <span class="ribbon-word rw-berry">✦ 加油 <small>jiāyóu</small></span>
+            <span class="ribbon-word rw-rose">♥ 汉语 <small>Hànyǔ</small></span>
+            <span class="ribbon-word rw-cocoa">☆ 朋友 <small>péngyou</small></span>
+            <span class="ribbon-word rw-berry">✦ 开心 <small>kāixīn</small></span>
+            <span class="ribbon-word rw-rose">♥ 谢谢 <small>xièxie</small></span>
+            <span class="ribbon-word rw-cocoa">☆ 真棒 <small>zhēn bàng</small></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== MAIN WORKSPACE ==================== -->
+      <main class="container main-content">
+        <!-- Breadcrumb Quick Strip -->
+        <div class="breadcrumb-strip">
+          <div class="breadcrumb-left">
+            <span class="font-calligraphy" style="font-size: 0.96rem; color: var(--imperial-red)">
+              ✦ 星星汉语 · HSK 1
+            </span>
+            <span>/</span>
+            <span id="breadcrumb-text" style="font-weight: 600">
+              Sách giáo trình HSK1: Bài khóa, Từ vựng &amp; Ngữ pháp
+            </span>
+          </div>
+          <div class="breadcrumb-right">
+            <span data-icon="sparkles"></span>
+            <span>Âm chuẩn Bắc Kinh 100%</span>
+          </div>
+        </div>
+
+        <!-- Dynamic Tab Content Root -->
+        <div id="app-view"></div>
+      </main>
+
+      <!-- ==================== FOOTER ==================== -->
+      <footer class="site-footer">
+        <div class="footer-inner footer-minimal">
+          <div class="footer-wish-cn font-calligraphy">如意吉祥</div>
+          <div class="footer-slogan-cn font-calligraphy">好好学习，天天向上</div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- ==================== MODAL: RADICALS LOOKUP ==================== -->
+    <div id="radical-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+      <div class="modal-dialog">
+        <div
+          style="
+            padding: 1.15rem 1.25rem;
+            background: linear-gradient(to right, var(--ivory-card), var(--warm-cream), rgba(249, 234, 239, 0.6));
+            border-bottom: 1px solid rgba(139, 30, 31, 0.15);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+          "
+        >
+          <div>
+            <div style="display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap">
+              <span class="badge-imperial font-calligraphy">部首·意蕴</span>
+              <h3
+                class="font-serif-sc"
+                style="margin: 0; font-size: 1.15rem; font-weight: 700; color: var(--imperial-red)"
+              >
+                Bảng Tra Cứu Ý Nghĩa Bộ Thủ HSK 1
+              </h3>
+            </div>
+            <p style="margin: 0.25rem 0 0; font-size: 0.75rem; color: rgba(94, 17, 19, 0.8)">
+              Hiểu nguồn gốc tượng hình qua ý nghĩa gốc của các bộ (Ví dụ: Bộ Nhân — Con người, Bộ Khẩu — Cái miệng, Bộ Nữ — Người phụ nữ...)
+            </p>
+          </div>
+          <button
+            id="btn-close-radical-modal"
+            type="button"
+            style="
+              padding: 0.4rem;
+              border-radius: 9999px;
+              background: #fff;
+              border: 1px solid #e5e7eb;
+              cursor: pointer;
+              color: #6b7280;
+            "
+            title="Đóng bảng tra cứu"
+          >
+            <span data-icon="x"></span>
+          </button>
+        </div>
+
+        <div
+          style="
+            padding: 0.85rem 1.25rem;
+            background: var(--warm-cream);
+            border-bottom: 1px solid rgba(139, 30, 31, 0.1);
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+          "
+        >
+          <div style="position: relative">
+            <span
+              data-icon="search"
+              style="
+                position: absolute;
+                left: 0.75rem;
+                top: 50%;
+                transform: translateY(-50%);
+                color: rgba(139, 30, 31, 0.6);
+                display: flex;
+              "
+            ></span>
+            <input
+              id="radical-search-input"
+              type="text"
+              placeholder="Tìm kiếm: gõ chữ Hán (亻, 女, 口...) hoặc nghĩa tiếng Việt (con người, miệng, nước, lửa, mẹ, nhà...)"
+              style="
+                width: 100%;
+                padding: 0.55rem 2.5rem 0.55rem 2.25rem;
+                border-radius: 0.75rem;
+                background: #fff;
+                border: 1px solid rgba(139, 30, 31, 0.22);
+                font-size: 0.82rem;
+                color: var(--ink-dark);
+                outline: none;
+              "
+            />
+          </div>
+
+          <div
+            id="radical-stroke-filters"
+            style="display: flex; align-items: center; gap: 0.4rem; overflow-x: auto; font-size: 0.75rem"
+          ></div>
+        </div>
+
+        <div
+          id="radical-modal-body"
+          style="padding: 1.25rem; overflow-y: auto; max-height: calc(90vh - 220px)"
+        ></div>
+
+        <div
+          style="
+            padding: 0.85rem 1.25rem;
+            background: var(--warm-cream);
+            border-top: 1px solid rgba(139, 30, 31, 0.15);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            font-size: 0.75rem;
+            color: var(--imperial-red-deep);
+          "
+        >
+          <span class="slogan-vi" style="font-style: italic; opacity: 0.8">
+            💡 Mẹo học: Nắm chắc ý nghĩa các bộ thủ sẽ giúp bạn nhớ nhanh mặt chữ Hán và hiểu sâu nguồn gốc tượng hình.
+          </span>
+          <button id="btn-close-radical-modal-foot" class="btn-primary" type="button" style="margin-left: auto">
+            Đóng bảng tra cứu
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
